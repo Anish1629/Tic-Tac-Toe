@@ -1,0 +1,172 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#1e293b,#0f172a);
+}
+
+.container{
+    text-align:center;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    padding:30px;
+    border-radius:20px;
+    width:90%;
+    max-width:450px;
+    color:white;
+}
+
+h1{
+    margin-bottom:25px;
+    font-family: "Orbitron", sans-serif;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+}
+
+.status{
+    font-size:1.2rem;
+    margin-bottom:25px;
+}
+
+.board{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:12px;
+    margin-bottom:25px;
+}
+
+.cell{
+    width:100px;
+    height:100px;
+    border:none;
+    border-radius:15px;
+    background:rgba(255,255,255,0.12);
+    color:white;
+    font-size:2.5rem;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.25s;
+}
+
+.cell:hover{
+    background:rgba(255,255,255,0.2);
+    transform:scale(1.05);
+}
+
+#restart{
+    padding:12px 25px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:#2563eb;
+    color:white;
+    font-size:1rem;
+    transition:.3s;
+}
+
+#restart:hover{
+    background:#1d4ed8;
+}
+
+@media(max-width:500px){
+
+    .cell{
+        width:80px;
+        height:80px;
+        font-size:2rem;
+    }
+
+}
+
+.credit{
+    margin-top: 20px;
+    text-align: center;
+    font-family: "Yuyu Short", sans-serif;
+    font-size: 2rem;
+    color: rgba(255,255,255,0.7);
+    letter-spacing: 1px;
+    opacity: 10;
+}
+
+.scoreboard{
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+    margin:20px 0 25px;
+}
+
+.score{
+    flex:1;
+    background:rgba(255,255,255,.1);
+    padding:12px;
+    border-radius:12px;
+    text-align:center;
+}
+
+.score span{
+    display:block;
+    font-size:.9rem;
+    color:#cbd5e1;
+    margin-bottom:5px;
+}
+
+.score h2{
+    font-size:2rem;
+    color:white;
+}
+
+@media (max-width:600px){
+
+    .container{
+        width:95%;
+        padding:20px;
+    }
+
+    h1{
+        font-size:2rem;
+    }
+
+    .status{
+        font-size:1rem;
+        margin-bottom:18px;
+    }
+
+    .board{
+        gap:10px;
+    }
+
+    .cell{
+        width:22vw;
+        height:22vw;
+        max-width:90px;
+        max-height:90px;
+        min-width:70px;
+        min-height:70px;
+        font-size:2rem;
+    }
+
+    .score h2{
+        font-size:1.5rem;
+    }
+
+    .score span{
+        font-size:.8rem;
+    }
+
+    #restart{
+        width:100%;
+        padding:14px;
+    }
+
+    .credit{
+        font-size:1.3rem;
+    }
+}
